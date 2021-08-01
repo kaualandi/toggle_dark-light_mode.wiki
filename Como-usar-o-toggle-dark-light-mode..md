@@ -1,4 +1,3 @@
-# Como usar o toggle dark/light mode.
 ## No seu html
 Cole no local:
 ~~~
