@@ -23,6 +23,8 @@ Cole no local:
 </div>
 ~~~
 
+> Você pode alterar o SVG por qualquer outro
+
 Cole no head
 ~~~
 <link rel="stylesheet" href="style.css">
